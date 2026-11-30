@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:44:09Z",
+  "generated_at": "2026-11-30T08:46:02Z",
   "generator": "numtrail.snapshot",
   "watchlist_size": 4,
   "dispatch_size": 1,
@@ -10,7 +10,7 @@
       "iso": "MY",
       "pretty": "+60 123456789",
       "source": "watchlist",
-      "probed_at": "2026-11-29T20:44:03Z",
+      "probed_at": "2026-11-30T08:45:57Z",
       "conclusive": 1,
       "found": [
         "mcmc.gov.my"
@@ -30,9 +30,9 @@
           "domain": "amazon.com",
           "status": "error",
           "found": false,
-          "detail": "the claim page carried neither marker (HTTP 200, 136805 bytes); ignorant reports 'not used' here",
+          "detail": "the claim page carried neither marker (HTTP 200, 136818 bytes); ignorant reports 'not used' here",
           "semantic": "account_exists",
-          "elapsed": 0.66
+          "elapsed": 0.527
         },
         {
           "module": "bird",
@@ -50,7 +50,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.278
+          "elapsed": 0.223
         },
         {
           "module": "ipqualityscore",
@@ -113,7 +113,7 @@
           "found": false,
           "detail": "empty 200 body from validate_phone_number \u2014 the endpoint answered nothing (ignorant reports this as 'rate limit')",
           "semantic": "account_exists",
-          "elapsed": 0.664
+          "elapsed": 0.515
         },
         {
           "module": "telesign",
@@ -166,7 +166,7 @@
       "iso": "MY",
       "pretty": "+60 1112345678",
       "source": "watchlist",
-      "probed_at": "2026-11-29T20:44:04Z",
+      "probed_at": "2026-11-30T08:45:58Z",
       "conclusive": 1,
       "found": [
         "mcmc.gov.my"
@@ -186,9 +186,9 @@
           "domain": "amazon.com",
           "status": "error",
           "found": false,
-          "detail": "the claim page carried neither marker (HTTP 200, 136798 bytes); ignorant reports 'not used' here",
+          "detail": "the claim page carried neither marker (HTTP 200, 136808 bytes); ignorant reports 'not used' here",
           "semantic": "account_exists",
-          "elapsed": 0.633
+          "elapsed": 0.608
         },
         {
           "module": "bird",
@@ -206,7 +206,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.275
+          "elapsed": 0.228
         },
         {
           "module": "ipqualityscore",
@@ -269,7 +269,7 @@
           "found": false,
           "detail": "empty 200 body from validate_phone_number \u2014 the endpoint answered nothing (ignorant reports this as 'rate limit')",
           "semantic": "account_exists",
-          "elapsed": 0.627
+          "elapsed": 0.319
         },
         {
           "module": "telesign",
@@ -322,7 +322,7 @@
       "iso": "MY",
       "pretty": "+60 321123456",
       "source": "watchlist",
-      "probed_at": "2026-11-29T20:44:06Z",
+      "probed_at": "2026-11-30T08:46:01Z",
       "conclusive": 1,
       "found": [
         "mcmc.gov.my"
@@ -340,11 +340,11 @@
         {
           "module": "amazon",
           "domain": "amazon.com",
-          "status": "blocked",
+          "status": "error",
           "found": false,
-          "detail": "the sign-in page carried no form inputs",
+          "detail": "the claim page carried neither marker (HTTP 200, 136806 bytes); ignorant reports 'not used' here",
           "semantic": "account_exists",
-          "elapsed": 0.037
+          "elapsed": 0.656
         },
         {
           "module": "bird",
@@ -362,7 +362,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.275
+          "elapsed": 0.174
         },
         {
           "module": "ipqualityscore",
@@ -425,7 +425,7 @@
           "found": false,
           "detail": "empty 200 body from validate_phone_number \u2014 the endpoint answered nothing (ignorant reports this as 'rate limit')",
           "semantic": "account_exists",
-          "elapsed": 0.673
+          "elapsed": 0.326
         },
         {
           "module": "telesign",
@@ -478,7 +478,7 @@
       "iso": "US",
       "pretty": "+1 5550100",
       "source": "watchlist",
-      "probed_at": "2026-11-29T20:44:09Z",
+      "probed_at": "2026-11-30T08:46:02Z",
       "conclusive": 0,
       "found": [],
       "results": [
@@ -496,9 +496,9 @@
           "domain": "amazon.com",
           "status": "error",
           "found": false,
-          "detail": "the claim page carried neither marker (HTTP 200, 136785 bytes); ignorant reports 'not used' here",
+          "detail": "the claim page carried neither marker (HTTP 200, 136805 bytes); ignorant reports 'not used' here",
           "semantic": "account_exists",
-          "elapsed": 0.63
+          "elapsed": 0.794
         },
         {
           "module": "bird",
@@ -516,7 +516,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.272
+          "elapsed": 0.171
         },
         {
           "module": "ipqualityscore",
@@ -579,7 +579,7 @@
           "found": false,
           "detail": "empty 200 body from validate_phone_number \u2014 the endpoint answered nothing (ignorant reports this as 'rate limit')",
           "semantic": "account_exists",
-          "elapsed": 0.668
+          "elapsed": 0.462
         },
         {
           "module": "telesign",
