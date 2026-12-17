@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:16:41Z",
+  "generated_at": "2026-12-17T06:14:17Z",
   "generator": "numtrail.snapshot",
   "watchlist_size": 4,
   "dispatch_size": 1,
@@ -10,7 +10,7 @@
       "iso": "MY",
       "pretty": "+60 123456789",
       "source": "watchlist",
-      "probed_at": "2026-12-16T21:16:37Z",
+      "probed_at": "2026-12-17T06:14:14Z",
       "conclusive": 1,
       "found": [
         "mcmc.gov.my"
@@ -32,7 +32,7 @@
           "found": false,
           "detail": "the sign-in page carried no form inputs",
           "semantic": "account_exists",
-          "elapsed": 0.262
+          "elapsed": 0.209
         },
         {
           "module": "bird",
@@ -50,7 +50,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.25
+          "elapsed": 0.136
         },
         {
           "module": "ipqualityscore",
@@ -113,7 +113,7 @@
           "found": false,
           "detail": "the validator answered with HTML, not a JSON verdict",
           "semantic": "account_exists",
-          "elapsed": 0.528
+          "elapsed": 0.662
         },
         {
           "module": "telesign",
@@ -166,7 +166,7 @@
       "iso": "MY",
       "pretty": "+60 1112345678",
       "source": "watchlist",
-      "probed_at": "2026-12-16T21:16:39Z",
+      "probed_at": "2026-12-17T06:14:15Z",
       "conclusive": 1,
       "found": [
         "mcmc.gov.my"
@@ -188,7 +188,7 @@
           "found": false,
           "detail": "the sign-in page carried no form inputs",
           "semantic": "account_exists",
-          "elapsed": 0.167
+          "elapsed": 0.131
         },
         {
           "module": "bird",
@@ -206,7 +206,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.259
+          "elapsed": 0.149
         },
         {
           "module": "ipqualityscore",
@@ -269,7 +269,7 @@
           "found": false,
           "detail": "the validator answered with HTML, not a JSON verdict",
           "semantic": "account_exists",
-          "elapsed": 0.405
+          "elapsed": 0.442
         },
         {
           "module": "telesign",
@@ -322,7 +322,7 @@
       "iso": "MY",
       "pretty": "+60 321123456",
       "source": "watchlist",
-      "probed_at": "2026-12-16T21:16:40Z",
+      "probed_at": "2026-12-17T06:14:16Z",
       "conclusive": 1,
       "found": [
         "mcmc.gov.my"
@@ -344,7 +344,7 @@
           "found": false,
           "detail": "the sign-in page carried no form inputs",
           "semantic": "account_exists",
-          "elapsed": 0.122
+          "elapsed": 0.082
         },
         {
           "module": "bird",
@@ -362,7 +362,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.253
+          "elapsed": 0.167
         },
         {
           "module": "ipqualityscore",
@@ -425,7 +425,7 @@
           "found": false,
           "detail": "the validator answered with HTML, not a JSON verdict",
           "semantic": "account_exists",
-          "elapsed": 0.391
+          "elapsed": 0.442
         },
         {
           "module": "telesign",
@@ -478,7 +478,7 @@
       "iso": "US",
       "pretty": "+1 5550100",
       "source": "watchlist",
-      "probed_at": "2026-12-16T21:16:41Z",
+      "probed_at": "2026-12-17T06:14:17Z",
       "conclusive": 0,
       "found": [],
       "results": [
@@ -498,7 +498,7 @@
           "found": false,
           "detail": "the sign-in page carried no form inputs",
           "semantic": "account_exists",
-          "elapsed": 0.118
+          "elapsed": 0.08
         },
         {
           "module": "bird",
@@ -516,7 +516,7 @@
           "found": false,
           "detail": "HTTP 429 from the lookup endpoint (ignorant calls this 'rate limit'); '{\"message\":\"\",\"status\":\"fail\"}'",
           "semantic": "account_exists",
-          "elapsed": 0.262
+          "elapsed": 0.134
         },
         {
           "module": "ipqualityscore",
@@ -579,7 +579,7 @@
           "found": false,
           "detail": "the validator answered with HTML, not a JSON verdict",
           "semantic": "account_exists",
-          "elapsed": 0.42
+          "elapsed": 0.495
         },
         {
           "module": "telesign",
